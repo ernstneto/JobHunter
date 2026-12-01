@@ -1,6 +1,11 @@
 # ============================================
 # JobHunter AI — Dev Environment Starter
 # Run from project root: .\scripts\start-dev.ps1
+#
+# OBSOLETO: use o orquestrador novo, que faz checksum, instalacao
+# automatica e inicia tudo em 1 terminal:
+#   .\scripts\dev.ps1
+# (este script permanece apenas como referencia do fluxo antigo)
 # ============================================
 
 `$ErrorActionPreference = "Stop"

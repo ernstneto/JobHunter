@@ -1,0 +1,68 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Dev: Iniciar tudo (checksum + start)",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "scripts/dev.ps1"],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": "build",
+            "runOptions": {
+                "runInTerminal": true
+            },
+            "problemMatcher": [],
+            "detail": "Analisa checksum, instala o que precisa e inicia ai-service, gateway e frontend em 1 terminal"
+        },
+        {
+            "label": "Dev: Reiniciar",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "scripts/dev.ps1", "restart"],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": "build",
+            "runOptions": {
+                "runInTerminal": true
+            },
+            "problemMatcher": [],
+            "detail": "Para os serviços e inicia tudo de novo"
+        },
+        {
+            "label": "Dev: Parar serviços",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "scripts/dev.ps1", "stop"],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [],
+            "detail": "Para todos os serviços iniciados pelo dev.ps1"
+        },
+        {
+            "label": "Dev: Status",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "scripts/dev.ps1", "status"],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [],
+            "detail": "Mostra pids em execução + health check dos 3 serviços"
+        },
+        {
+            "label": "Dev: Checksum",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "scripts/dev.ps1", "checksum"],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [],
+            "detail": "Mostra os hashes (checksum) da estrutura de código de cada área"
+        }
+    ]
+}
