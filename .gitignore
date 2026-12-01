@@ -21,6 +21,9 @@ output.txt
 history_chat.txt
 handoff.txt
 
+# Dev orchestrator (checksum manifest, pids, logs)
+.dev/
+
 # OS-generated files
 .DS_Store
 Thumbs.db
