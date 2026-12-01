@@ -319,9 +319,9 @@ function Start-Services {
 
     if ($okAi -and $okGw -and $okWeb) {
         Write-Title "Pronto! Todos os serviços no ar"
-        Write-Host ("  AI Service : http://localhost:$AIPort/health" -ForegroundColor White)
-        Write-Host ("  API Gateway: http://localhost:$GWPort/health" -ForegroundColor White)
-        Write-Host ("  Frontend   : http://localhost:$WebPort" -ForegroundColor White)
+        Write-Host "  AI Service : http://localhost:$AIPort/health" -ForegroundColor White
+        Write-Host "  API Gateway: http://localhost:$GWPort/health" -ForegroundColor White
+        Write-Host "  Frontend   : http://localhost:$WebPort" -ForegroundColor White
         Write-Host "  Ctrl+C para parar tudo (ou '.\scripts\dev.ps1 stop')" -ForegroundColor DarkGray
     } else {
         Write-Fail "Serviços não ficaram todos verdes. Mantendo o terminal aberto para os logs."
